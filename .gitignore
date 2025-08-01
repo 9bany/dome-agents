@@ -1,0 +1,10 @@
+__pycache__
+.env
+test.*
+.chainlit
+chainlit.md
+.venv
+model
+.vscode
+src/core/agents/data_agent/output
+src/static/images/

@@ -1,0 +1,81 @@
+{
+    "users": [
+        {
+            "user_id": 1001,
+            "user_name": "Tiến",
+            "gender": "male",
+            "dob": "1967",
+            "type": "driver",
+            "tax_refund": {"2023":  0, "2024":  2500000},
+            "tier": 0
+        },
+        {
+            "user_id": 1002,
+            "user_name": "Dung",
+            "gender": "female",
+            "age": "2001",
+            "type": "user",
+            "tax_refund": null,
+            "tier": 3
+        },
+        {
+            "user_id": 1003,
+            "user_name": "Loan",
+            "gender": "unknown",
+            "age": null,
+            "type": "user",
+            "tax_refund": null,
+            "tier": 5
+        }
+    ],
+    "orders": [
+        {
+            "order_id": 20001,
+            "user_id": 1002,
+            "status": "completed",
+            "restaurant_name": "Bún Bò Hương Béo",
+            "price": 197000,
+            "created_at": "2025-04-13 09:30:30"
+        },
+        {
+            "order_id": 20002,
+            "user_id": 1002,
+            "status": "delivering",
+            "restaurant_name": "Bánh tráng trộn Quận 2",
+            "price": 47000,
+            "created_at": "2025-04-14 10:30:30"
+        },
+        {
+            "order_id": 20003,
+            "user_id": 1001,
+            "status": "canceled",
+            "restaurant_name": "bánh mì bò kho cô Tám",
+            "price": 95000,
+            "created_at": "2025-04-14 11:15:30"
+        },
+        {
+            "order_id": 20004,
+            "user_id": 1001,
+            "status": "completed",
+            "restaurant_name": "Hủ tiếu Nam Vang Phương Hồng",
+            "price": 120000,
+            "created_at": "2025-04-12 21:30:30"
+        },
+        {
+            "order_id": 20005,
+            "user_id": 1001,
+            "status": "processing",
+            "restaurant_name": "Rau má Mix Nguyễn Văn Đậu",
+            "price": 37500,
+            "created_at": "2025-04-13 13:30:30"
+        },
+        {
+            "order_id": 20006,
+            "user_id": 1001,
+            "status": "canceled",
+            "restaurant_name": "Nước ép trái cây Bạch Đằng",
+            "price": 66000,
+            "created_at": "2025-04-14 10:30:30"
+        }
+    ]
+}
